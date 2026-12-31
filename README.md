@@ -32,8 +32,10 @@ On a Galaxy Watch you can choose "Record idea" for the double press of the Home 
 ## On the phone
 
 <p align="center">
-  <img src="docs/pictures/phone-record.png" alt="The top of the phone app: the tabs Ideas and Tags, and a red button called Record an idea" width="420">
+  <img src="docs/pictures/phone-ideas.png" alt="The phone app: a red button called Record an idea, and below it a list of ideas, each with its date, length, tag and the buttons Play and Delete" width="320">
 </p>
+
+The picture is from the author's own copy, which also sends ideas to a PC. The app you download saves them on the phone only.
 
 - Ideas from the watch appear in a list, where you can play or delete them.
 - "Record an idea" records on the phone too, with the same tags.

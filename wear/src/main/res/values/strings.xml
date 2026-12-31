@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Quick Ideas</string>
+    <string name="record_label">Record idea</string>
+    <string name="list_label">Ideas list</string>
+    <string name="tile_label">Record idea</string>
+    <string name="tile_description">One tap starts recording an idea</string>
+</resources>

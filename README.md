@@ -1,6 +1,7 @@
 <p align="center">
-  <img src="docs/pictures/watch-recording.png" alt="The watch while recording: a timer, a Pause button and a red Stop button" width="240">
-  <img src="docs/pictures/watch-keep.png" alt="The watch after recording: the question Keep this idea?, with the buttons Keep and Discard" width="240">
+  <img src="docs/pictures/watch-recording.png" alt="The watch while recording: a timer, a Pause button and a red Stop button" width="220">
+  <img src="docs/pictures/watch-keep.png" alt="The watch after recording: the question Keep this idea?, with the buttons Keep and Discard" width="220">
+  <img src="docs/pictures/watch-tags.png" alt="The watch showing a list of tags to tick, with a green Done button on top" width="220">
 </p>
 
 <p align="center"><strong>
@@ -20,7 +21,7 @@ There are two apps that work together, one for the watch and one for the phone. 
 
 - "Record idea" starts recording as soon as it opens. There is also a tile with a record button.
 - You can pause and go on. Recording continues with the screen off.
-- After Stop, choose Keep or Discard, then tick any tags you want.
+- After Stop, choose Keep or Discard, then tick any tags you want. The tags in the picture are one person's own list; the app starts with general ones, and you can change them on the phone.
 - "Ideas list" shows the ideas still waiting on the watch. Tap one to play it.
 - The phone can be away while you record. Ideas wait on the watch and are sent when the phone is connected again. The watch deletes its copy after the phone confirms that the idea arrived.
 
